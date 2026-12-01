@@ -1,0 +1,88 @@
+{
+  "accuracy": 0.665,
+  "precision_macro": 0.6688469261233253,
+  "recall_macro": 0.6999773380216824,
+  "f1_macro": 0.6730970792799904,
+  "classification_report": {
+    "Baja": {
+      "precision": 0.6329113924050633,
+      "recall": 0.8620689655172413,
+      "f1-score": 0.7299270072992701,
+      "support": 58.0
+    },
+    "Media": {
+      "precision": 0.671875,
+      "recall": 0.48314606741573035,
+      "f1-score": 0.5620915032679739,
+      "support": 89.0
+    },
+    "Alta": {
+      "precision": 0.7017543859649122,
+      "recall": 0.7547169811320755,
+      "f1-score": 0.7272727272727273,
+      "support": 53.0
+    },
+    "accuracy": 0.665,
+    "macro avg": {
+      "precision": 0.6688469261233253,
+      "recall": 0.6999773380216824,
+      "f1-score": 0.6730970792799904,
+      "support": 200.0
+    },
+    "weighted avg": {
+      "precision": 0.6684935910781701,
+      "recall": 0.665,
+      "f1-score": 0.6545368237983095,
+      "support": 200.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      50,
+      8,
+      0
+    ],
+    [
+      29,
+      43,
+      17
+    ],
+    [
+      0,
+      13,
+      40
+    ]
+  ],
+  "labels": [
+    "Baja",
+    "Media",
+    "Alta"
+  ],
+  "n_records": 1000,
+  "n_train": 800,
+  "n_test": 200,
+  "seed": 42,
+  "max_depth": 5,
+  "feature_names": [
+    "categoria",
+    "precio_soles",
+    "dia_semana",
+    "mes",
+    "promocion_activa",
+    "stock_disponible",
+    "ventas_dia_1",
+    "ventas_dia_2",
+    "ventas_dia_3",
+    "promedio_ventas_7d"
+  ],
+  "classes": [
+    "Alta",
+    "Baja",
+    "Media"
+  ],
+  "thresholds_units": {
+    "Baja": "<15",
+    "Media": "15–26",
+    "Alta": "≥27"
+  }
+}
